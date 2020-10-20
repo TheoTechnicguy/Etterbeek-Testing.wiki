@@ -1,4 +1,3 @@
-# Introduction
 Welcome to this wiki. I hope you will understand everything I teach you (if not, feel free to as questions or create an issue).
 This repository is a repository created for the Belgian Red-Cross, specifically to help the encoding and saving of data between the platforms and prevent copy-pasting at the testing site in Etterbeek.
 
@@ -6,7 +5,7 @@ This repository is a repository created for the Belgian Red-Cross, specifically 
 For release use, you will need the following:
 1. A Computer running Windows 10.
 1. Access to Internet on the PC you intend to use the program.
-1. Logins and the corresponding passwords for all the sites covered in [Authentication](https://github.com/TheoTechnicguy/Etterbeek-Testing/wiki/wiki/Authentication)
+1. Logins and the corresponding passwords for all the sites covered in [Authentication](https://github.com/TheoTechnicguy/Etterbeek-Testing/wiki/Authentication)
 1. The Firefox or Chrome browser **and** the corresponding driver (also in the readme.md):
   * Mozilla Firefox: [Geckodriver](https://github.com/mozilla/geckodriver/releases) from Mozilla for Firefox.
   * Google Chrome: [Chromedriver](https://chromedriver.chromium.org/downloads) from Google for Chrome.
